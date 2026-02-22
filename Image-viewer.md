@@ -1,5 +1,3 @@
-# Image viewer
-
 Click a card's cover or thumbnail to open the image viewer — a fullscreen overlay with pan and zoom.
 
 The image viewer can be fully disabled in Style Settings, along with individual features like zoom or click-to-dismiss.
@@ -32,7 +30,7 @@ The image viewer can be fully disabled in Style Settings, along with individual 
 
 ## Style Settings
 
-These options are available under **Image viewer** in [Style Settings](https://github.com/mgmeyers/obsidian-style-settings).
+These options are available under **Image viewer** in [Style Settings](https://obsidian.md/plugins?id=obsidian-style-settings).
 
 | Setting | Description | Default |
 |---|---|---|
