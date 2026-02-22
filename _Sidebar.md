@@ -1,3 +1,0 @@
-- [[Home]]
-- [[Settings]]
-- [[Image viewer]]
